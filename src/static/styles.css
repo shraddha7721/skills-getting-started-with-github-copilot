@@ -74,6 +74,45 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.activity-participants {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-top: 1px solid #dfe3f2;
+  border-radius: 0 0 4px 4px;
+  background-color: #f0f3ff;
+}
+
+.activity-participants h5 {
+  margin-bottom: 8px;
+  color: #1a237e;
+  font-size: 0.95rem;
+}
+
+.activity-participants ul {
+  padding-left: 0;
+  list-style: none;
+  color: #444;
+}
+
+.activity-participants li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.participant-email {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.activity-participants .no-participants {
+  margin-bottom: 0;
+  color: #666;
+  font-style: italic;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
@@ -106,6 +145,44 @@ button {
 
 button:hover {
   background-color: #3949ab;
+}
+
+.activity-participants .unregister-button {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 5px;
+  border: 1px solid #efc3c0;
+  border-radius: 4px;
+  background-color: white;
+  color: #b42318;
+}
+
+.activity-participants .unregister-button:hover {
+  background-color: #ffebee;
+}
+
+.activity-participants .unregister-button:focus-visible {
+  outline: 2px solid #b42318;
+  outline-offset: 2px;
+}
+
+.unregister-button svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.unregister-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
 }
 
 .message {
